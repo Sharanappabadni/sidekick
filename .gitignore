@@ -1,0 +1,8 @@
+cat <<EOF > .gitignore
+.venv/
+__pycache__/
+.env
+.playwright/
+node_modules/
+*.log
+EOF
